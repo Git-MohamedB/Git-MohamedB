@@ -17,6 +17,9 @@ Je travaille sur les systèmes critiques, le DevOps, le Cloud et le DevSecOps : 
 
 ## Projets Épinglés
 
+- **[pg-backup-guard](https://github.com/Git-MohamedB/pg-backup-guard)** (`Go`, `PostgreSQL`, `AES-256-GCM`, `Docker`, `Prometheus`, `Trivy`)
+  CLI Go autonome (zéro dépendance externe) automatisant les sauvegardes PostgreSQL chiffrées en streaming (`pg_dump` -> `gzip` -> `AES-256-GCM` par blocs de 64 KiB avec AAD et manifestes `SHA-256` atomiques), les tests complets de restauration dans un conteneur Docker PostgreSQL éphémère, la rétention, `/metrics` Prometheus avec cache TTL, conteneur non-root (`UID 10001`) et SBOM CycloneDX signé Cosign.
+
 - **[secure-gpu-upscaler](https://github.com/Git-MohamedB/secure-gpu-upscaler)** (`Python`, `FastAPI`, `PyTorch`, `Docker`, `Trivy`)
   Microservice d'inférence GPU durci autour de Real-ESRGAN (x4plus anime 6B) conçu pour traiter des uploads non fiables : lecture streamée bornée à 10 Mo, validation par magic bytes, inspection paresseuse Pillow contre les decompression bombs (> 2048x2048), vérification SHA-256 des poids, tuilage VRAM FP16 en 512x512, logs JSON structurés, conteneur non-root (`UID 10001`), tests API CI CPU et scan Trivy.
 

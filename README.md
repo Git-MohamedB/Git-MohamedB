@@ -17,6 +17,9 @@ I focus on critical systems, DevOps, Cloud, and DevSecOps, with hands-on work sp
 
 ## Pinned Projects
 
+- **[pg-backup-guard](https://github.com/Git-MohamedB/pg-backup-guard)** (`Go`, `PostgreSQL`, `AES-256-GCM`, `Docker`, `Prometheus`, `Trivy`)
+  Zero-dependency Go CLI automating encrypted PostgreSQL backups (`pg_dump` -> `gzip` -> chunked 64 KiB `AES-256-GCM` with authenticated AAD and atomic `SHA-256` manifests), automated full restore drills inside ephemeral Docker PostgreSQL containers, retention pruning, TTL-cached Prometheus `/metrics`, non-root container (`UID 10001`), and Cosign-signed CycloneDX SBOMs.
+
 - **[secure-gpu-upscaler](https://github.com/Git-MohamedB/secure-gpu-upscaler)** (`Python`, `FastAPI`, `PyTorch`, `Docker`, `Trivy`)
   Hardened CUDA inference microservice built around Real-ESRGAN (x4plus anime 6B) to handle untrusted uploads safely: bounded 10 MB streaming, magic-bytes verification, Pillow lazy header checks against decompression bombs (> 2048x2048), SHA-256 model weight verification, FP16 VRAM-bounded 512x512 tiling, structured JSON logs, non-root container (`UID 10001`), CPU API CI tests, and Trivy scans.
 
